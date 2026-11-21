@@ -1,14 +1,11 @@
-<p align="center">
-  <a href="https://jukiper.com"><img src="https://raw.githubusercontent.com/JUKIPER/.github/main/profile/banner.png" alt="JUKIPER — Products that move work forward." width="640"></a>
-</p>
-
 # JUKIPER
 
-**Products that move work forward.**
+JUKIPER is the engineering blog of Ümit Demirtaş.
 
-JUKIPER is a software company. It builds its own products, and writes down how.
-Two pillars: the products, and the writing.
+I have spent more than a decade turning enterprise infrastructure into software. Here I write about what that work teaches me: technology, short news, my own solutions, and the code behind them.
 
-**AI · Automation & Orchestration · DevOps · Product building**
+**Automation & Orchestration · Software Architecture · AI**
 
-🌐 [jukiper.com](https://jukiper.com) · 📦 [Products](https://jukiper.com/products/) · 📝 [Blog](https://jukiper.com/blog/) · 𝕏 [@jukiperhq](https://x.com/jukiperhq) · ✉️ info@jukiper.com
+This organization is where the code from the blog lives. Open-source projects and tools will be published here as they are ready.
+
+🌐 [jukiper.com](https://jukiper.com) · 📝 [Blog](https://jukiper.com/blog/) · 𝕏 [@jukiperhq](https://x.com/jukiperhq) · ✉️ info@jukiper.com
