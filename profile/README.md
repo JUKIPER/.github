@@ -1,3 +1,5 @@
+<img src="./banner.png" alt="JUKIPER: Design. Automate. Share. Field notes on infrastructure, cloud and AI." width="100%">
+
 # JUKIPER
 
 JUKIPER is the engineering blog of Ümit Demirtaş.

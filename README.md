@@ -5,7 +5,7 @@ Organization-level files for [JUKIPER](https://github.com/JUKIPER).
 ## What is here
 
 - `profile/README.md`: the text shown on the organization's GitHub page. Edit this file to change the public profile.
-- `profile/banner.png`: an older banner image. The profile no longer uses it.
+- `profile/banner.png`: the banner at the top of the profile. It is generated in the `jukiper-brand` repository (`social/banner-github.png`); regenerate it there and copy it here, do not edit it by hand.
 
 ## What can be added here
 
